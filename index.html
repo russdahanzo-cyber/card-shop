@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>My Card Shop</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1 id="shop-name">My Card Shop</h1>
+    <p id="shop-tagline" class="tagline"></p>
+    <nav class="filters" aria-label="Filter cards">
+      <button class="filter active" data-filter="all">All</button>
+      <button class="filter" data-filter="sale">For sale</button>
+      <button class="filter" data-filter="collection">Collection</button>
+    </nav>
+  </header>
+
+  <main>
+    <p id="status" class="status" role="status"></p>
+    <ul id="card-grid" class="card-grid" aria-live="polite"></ul>
+  </main>
+
+  <footer class="site-footer">
+    <p>Prices are in USD. Contact details go here.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

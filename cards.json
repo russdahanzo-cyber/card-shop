@@ -1,0 +1,44 @@
+{
+  "shop": {
+    "name": "My Card Shop",
+    "tagline": "Rare cards, shown and sold by hand."
+  },
+  "cards": [
+    {
+      "id": "sample-001",
+      "name": "Sample Card One",
+      "set": "Example Set",
+      "number": "001/100",
+      "condition": "Near Mint",
+      "price": 25.00,
+      "currency": "USD",
+      "forSale": true,
+      "description": "Placeholder card. Replace with your own details.",
+      "image": ""
+    },
+    {
+      "id": "sample-002",
+      "name": "Sample Card Two",
+      "set": "Example Set",
+      "number": "002/100",
+      "condition": "Mint",
+      "price": 80.00,
+      "currency": "USD",
+      "forSale": true,
+      "description": "Placeholder card. Replace with your own details.",
+      "image": ""
+    },
+    {
+      "id": "sample-003",
+      "name": "Sample Card Three",
+      "set": "Example Set",
+      "number": "003/100",
+      "condition": "Lightly Played",
+      "price": 12.50,
+      "currency": "USD",
+      "forSale": false,
+      "description": "Not for sale. Shown in the collection.",
+      "image": ""
+    }
+  ]
+}
